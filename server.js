@@ -259,7 +259,7 @@ app.get("/api/v1/alerts", async (req, res) => {
 
 // Inicialização
 const PORT = process.env.PORT || 3000
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
   console.log(`
   =========================================
   🚀 API DE SEGURANÇA VEICULAR ATIVA
